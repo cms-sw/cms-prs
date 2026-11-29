@@ -2526,7 +2526,7 @@
     "52288": {
         "base_branch": "master",
         "changed_files_names": [
-            "Configuration/ProcessModifiers/python/genWeightAddition_cff.py",
+            "Configuration/ProcessModifiers/python/skipGenWeights_cff.py",
             "Configuration/StandardSequences/python/Generator_cff.py",
             "DataFormats/NanoAOD/src/classes_def.xml",
             "DataFormats/StdDictionaries/src/classes_def_map.xml",
@@ -2544,8 +2544,10 @@
             "GeneratorInterface/Core/test/BuildFile.xml",
             "GeneratorInterface/Core/test/dumpWeightInfo.py",
             "GeneratorInterface/Core/test/test_catch2_GenWeightHelper.cc",
+            "GeneratorInterface/Core/test/test_catch2_WeightParsingSafety.cc",
             "GeneratorInterface/LHEInterface/test/createLHEFormatFromROOTFile.py",
             "PhysicsTools/NanoAOD/interface/GenWeightCounters.h",
+            "PhysicsTools/NanoAOD/interface/GenWeightGroupSelection.h",
             "PhysicsTools/NanoAOD/plugins/GenWeightsTableProducer.cc",
             "PhysicsTools/NanoAOD/plugins/LHETablesProducer.cc",
             "PhysicsTools/NanoAOD/plugins/NanoAODOutputModule.cc",
@@ -2557,6 +2559,8 @@
             "PhysicsTools/NanoAOD/python/nano_cff.py",
             "PhysicsTools/NanoAOD/python/nanogen_cff.py",
             "PhysicsTools/NanoAOD/python/particlelevel_cff.py",
+            "PhysicsTools/NanoAOD/test/BuildFile.xml",
+            "PhysicsTools/NanoAOD/test/testGenWeightsTableHelpers.cc",
             "PhysicsTools/NanoAOD/test/testNanoWeights.py",
             "PhysicsTools/PatAlgos/python/slimming/MicroEventContent_cff.py",
             "SimDataFormats/GeneratorProducts/BuildFile.xml",
@@ -2571,19 +2575,19 @@
             "SimDataFormats/GeneratorProducts/interface/UnknownWeightGroupInfo.h",
             "SimDataFormats/GeneratorProducts/interface/WeightGroupInfo.h",
             "SimDataFormats/GeneratorProducts/src/GenWeightInfoProduct.cc",
-            "SimDataFormats/GeneratorProducts/src/MEParamWeightGroupInfo.cc",
             "SimDataFormats/GeneratorProducts/src/PartonShowerWeightGroupInfo.cc",
             "SimDataFormats/GeneratorProducts/src/PdfWeightGroupInfo.cc",
             "SimDataFormats/GeneratorProducts/src/ScaleWeightGroupInfo.cc",
-            "SimDataFormats/GeneratorProducts/src/UnknownWeightGroupInfo.cc",
             "SimDataFormats/GeneratorProducts/src/WeightGroupInfo.cc",
             "SimDataFormats/GeneratorProducts/src/classes.h",
-            "SimDataFormats/GeneratorProducts/src/classes_def.xml"
+            "SimDataFormats/GeneratorProducts/src/classes_def.xml",
+            "SimDataFormats/GeneratorProducts/test/BuildFile.xml",
+            "SimDataFormats/GeneratorProducts/test/testWeightGroupIndices.cc"
         ],
         "created_at": 1793007630,
         "number": 52288,
         "state": "open",
-        "updated_at": 1794572765
+        "updated_at": 1795973067
     },
     "52290": {
         "base_branch": "CMSSW_17_0_X",
