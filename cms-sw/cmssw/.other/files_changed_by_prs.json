@@ -2526,10 +2526,6 @@
     "52288": {
         "base_branch": "master",
         "changed_files_names": [
-            "Configuration/Generator/python/Herwig7Settings/Herwig7PSWeightsSettings_cfi.py",
-            "Configuration/Generator/python/sherpa_ZtoLL_2j_MEPSatNLO_13TeV_MASTER_cff.py",
-            "Configuration/Generator/python/sherpa_ttbar_2j_MENLOPS_13TeV_MASTER_ExtGen_cff.py",
-            "Configuration/Generator/python/sherpa_ttbar_2j_MENLOPS_13TeV_MASTER_cff.py",
             "Configuration/ProcessModifiers/python/skipGenWeights_cff.py",
             "Configuration/StandardSequences/python/Generator_cff.py",
             "DataFormats/NanoAOD/src/classes_def.xml",
@@ -2549,11 +2545,6 @@
             "GeneratorInterface/Core/test/dumpWeightInfo.py",
             "GeneratorInterface/Core/test/test_catch2_GenWeightHelper.cc",
             "GeneratorInterface/Core/test/test_catch2_WeightParsingSafety.cc",
-            "GeneratorInterface/Herwig7Interface/BuildFile.xml",
-            "GeneratorInterface/Herwig7Interface/interface/Herwig7Weights.h",
-            "GeneratorInterface/Herwig7Interface/plugins/Herwig7Hadronizer.cc",
-            "GeneratorInterface/Herwig7Interface/plugins/Herwig7HepMC3Hadronizer.cc",
-            "GeneratorInterface/Herwig7Interface/src/Herwig7Weights.cc",
             "GeneratorInterface/LHEInterface/test/createLHEFormatFromROOTFile.py",
             "PhysicsTools/NanoAOD/interface/GenWeightCounters.h",
             "PhysicsTools/NanoAOD/interface/GenWeightGroupSelection.h",
@@ -2596,7 +2587,7 @@
         "created_at": 1793007630,
         "number": 52288,
         "state": "open",
-        "updated_at": 1795980770
+        "updated_at": 1795987918
     },
     "52290": {
         "base_branch": "CMSSW_17_0_X",
