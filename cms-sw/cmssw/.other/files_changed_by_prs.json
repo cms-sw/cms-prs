@@ -5051,5 +5051,33 @@
         "number": 52678,
         "state": "open",
         "updated_at": 1795965131
+    },
+    "52679": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "SimG4Core/Application/interface/Phase2TrackFilter.h",
+            "SimG4Core/Application/python/g4SimHits_cfi.py",
+            "SimG4Core/Application/src/Phase2TrackFilter.cc",
+            "SimG4Core/Application/src/StackingAction.cc",
+            "SimG4Core/CustomPhysics/doc/Quirks.md",
+            "SimG4Core/CustomPhysics/interface/CMSQuirkPhysics.h",
+            "SimG4Core/CustomPhysics/interface/QuirkAnnihilation.h",
+            "SimG4Core/CustomPhysics/interface/QuirkHelicity.h",
+            "SimG4Core/CustomPhysics/interface/QuirkInfracolorForce.h",
+            "SimG4Core/CustomPhysics/interface/QuirkWatcher.h",
+            "SimG4Core/CustomPhysics/python/Exotica_Quirk_SIM_cfi.py",
+            "SimG4Core/CustomPhysics/src/CMSQuirkPhysics.cc",
+            "SimG4Core/CustomPhysics/src/QuirkAnnihilation.cc",
+            "SimG4Core/CustomPhysics/src/QuirkHelicity.cc",
+            "SimG4Core/CustomPhysics/src/QuirkInfracolorForce.cc",
+            "SimG4Core/CustomPhysics/src/QuirkWatcher.cc",
+            "SimG4Core/CustomPhysics/test/BuildFile.xml",
+            "SimG4Core/CustomPhysics/test/quirk_pairgun_cfg.py",
+            "SimG4Core/CustomPhysics/test/testQuirkAnnihilation.cpp"
+        ],
+        "created_at": 1796038299,
+        "number": 52679,
+        "state": "open",
+        "updated_at": 1796038329
     }
 }
