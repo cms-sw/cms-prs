@@ -1960,12 +1960,13 @@
             "FWCore/Services/plugins/ProcSmaps.cc",
             "FWCore/Services/plugins/ProcSmaps.h",
             "FWCore/Services/plugins/SimpleMemoryCheck.cc",
-            "Validation/Performance/python/MemoryMappedFilesReport.py"
+            "Validation/Performance/python/MemoryMappedFilesReport.py",
+            "Validation/Performance/python/TimeMemorySummary.py"
         ],
         "created_at": 1790797060,
         "number": 52040,
         "state": "open",
-        "updated_at": 1795208732
+        "updated_at": 1796148082
     },
     "52075": {
         "base_branch": "CMSSW_15_0_X",
