@@ -4233,6 +4233,9 @@
             "CondFormats/MTDObjects/src/alpaka/ES_BTLElectronicsToDetIdMappingDevice.cc",
             "Configuration/EventContent/python/EventContent_cff.py",
             "Configuration/ProcessModifiers/python/mtdRawData_cff.py",
+            "Configuration/PyReleaseValidation/README.md",
+            "Configuration/PyReleaseValidation/python/relval_Run4.py",
+            "Configuration/PyReleaseValidation/python/relval_gpu.py",
             "Configuration/PyReleaseValidation/python/upgradeWorkflowComponents.py",
             "Configuration/StandardSequences/python/DigiToRaw_cff.py",
             "Configuration/StandardSequences/python/RawToDigi_cff.py",
@@ -4263,7 +4266,7 @@
         "created_at": 1795524721,
         "number": 52643,
         "state": "open",
-        "updated_at": 1795781610
+        "updated_at": 1796120965
     },
     "52645": {
         "base_branch": "CMSSW_17_1_X",
