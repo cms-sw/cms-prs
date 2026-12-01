@@ -4606,13 +4606,9 @@
         "base_branch": "master",
         "changed_files_names": [
             "DQMOffline/Trigger/plugins/JetMETHLTOfflineSource.cc",
-            "HLTrigger/Configuration/python/HLT_2026v13_cff.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiMHT140_cfi.py",
-            "HLTrigger/Configuration/python/HLT_FULL_cff.py",
-            "HLTrigger/Configuration/python/HLT_GRun_cff.py",
-            "HLTrigger/Configuration/test/OnLine_HLT_2026v13.py",
-            "HLTrigger/Configuration/test/OnLine_HLT_FULL.py",
-            "HLTrigger/Configuration/test/OnLine_HLT_GRun.py",
+            "HLTrigger/Configuration/python/common.py",
+            "HLTrigger/Configuration/python/customizeHLTforCMSSW.py",
             "HLTrigger/HLTcore/interface/HLTFilter.h",
             "HLTrigger/JetMET/interface/HLTHtMhtFilter.h",
             "HLTrigger/JetMET/interface/HLTMhtFilter.h",
@@ -4624,7 +4620,7 @@
         "created_at": 1796131741,
         "number": 52685,
         "state": "open",
-        "updated_at": 1796131780
+        "updated_at": 1796137462
     },
     "52687": {
         "base_branch": "master",
