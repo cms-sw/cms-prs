@@ -4601,5 +4601,29 @@
         "number": 52684,
         "state": "open",
         "updated_at": 1796131242
+    },
+    "52685": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DQMOffline/Trigger/plugins/JetMETHLTOfflineSource.cc",
+            "HLTrigger/Configuration/python/HLT_2026v13_cff.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiMHT140_cfi.py",
+            "HLTrigger/Configuration/python/HLT_FULL_cff.py",
+            "HLTrigger/Configuration/python/HLT_GRun_cff.py",
+            "HLTrigger/Configuration/test/OnLine_HLT_2026v13.py",
+            "HLTrigger/Configuration/test/OnLine_HLT_FULL.py",
+            "HLTrigger/Configuration/test/OnLine_HLT_GRun.py",
+            "HLTrigger/HLTcore/interface/HLTFilter.h",
+            "HLTrigger/JetMET/interface/HLTHtMhtFilter.h",
+            "HLTrigger/JetMET/interface/HLTMhtFilter.h",
+            "HLTrigger/JetMET/plugins/SealModule.cc",
+            "HLTrigger/JetMET/src/HLTHtMhtFilter.cc",
+            "HLTrigger/JetMET/src/HLTMhtFilter.cc",
+            "HLTriggerOffline/Egamma/src/EmDQM.cc"
+        ],
+        "created_at": 1796131741,
+        "number": 52685,
+        "state": "open",
+        "updated_at": 1796131780
     }
 }
