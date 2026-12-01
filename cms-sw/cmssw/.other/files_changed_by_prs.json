@@ -4933,5 +4933,22 @@
         "number": 52681,
         "state": "open",
         "updated_at": 1796113831
+    },
+    "52682": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DataFormats/FTLRecHit/interface/BTLRecHit.h",
+            "DataFormats/FTLRecHit/interface/ETLRecHit.h",
+            "DataFormats/FTLRecHit/interface/MTDRecHitCollections.h",
+            "DataFormats/FTLRecHit/src/classes.h",
+            "DataFormats/FTLRecHit/src/classes_def.xml",
+            "RecoLocalFastTime/Configuration/python/RecoLocalFastTime_cff.py",
+            "RecoLocalFastTime/FTLRecProducers/plugins/BTLRecHitSoAToAoSProducer.cc",
+            "RecoLocalFastTime/FTLRecProducers/plugins/ETLRecHitSoAToAoSProducer.cc"
+        ],
+        "created_at": 1796114610,
+        "number": 52682,
+        "state": "open",
+        "updated_at": 1796114640
     }
 }
