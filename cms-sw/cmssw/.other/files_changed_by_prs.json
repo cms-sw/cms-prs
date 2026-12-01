@@ -4668,5 +4668,29 @@
         "number": 52690,
         "state": "open",
         "updated_at": 1796151339
+    },
+    "52691": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalLayerClustersEEMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalLayerClustersHSciMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalLayerClustersHSiMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoALayerClustersProducerHSciMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoALayerClustersProducerHSiMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoALayerClustersProducerMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoARecHitsLayerClustersProducerHSciMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoARecHitsLayerClustersProducerHSiMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoARecHitsLayerClustersProducerMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoARecHitsProducerHSciMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoARecHitsProducerHSiMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHgcalSoARecHitsProducerMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltMergeLayerClustersMuonSeeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTHgcalLayerClustersMuonSeededSequence_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTTICLLocalRecoMuonSeededSequence_cfi.py"
+        ],
+        "created_at": 1796152479,
+        "number": 52691,
+        "state": "open",
+        "updated_at": 1796152509
     }
 }
