@@ -5313,39 +5313,6 @@
         "state": "open",
         "updated_at": 1796209639
     },
-    "52695": {
-        "base_branch": "master",
-        "changed_files_names": [
-            "Geometry/MTDTBCommonData/data/dd4hep/cmsExtendedGeometryETLTB2026_SPS.xml",
-            "Geometry/MTDTBCommonData/data/dd4hep/cmsExtendedGeometryETLTB2027_DESY.xml",
-            "Geometry/MTDTBCommonData/data/etl/etl2026_SPS/cms.xml",
-            "Geometry/MTDTBCommonData/data/etl/etl2026_SPS/etl.xml",
-            "Geometry/MTDTBCommonData/data/etl/etl2026_SPS/mtdStructureTopology.xml",
-            "Geometry/MTDTBCommonData/data/etl/etl2027_DESY/cms.xml",
-            "Geometry/MTDTBCommonData/data/etl/etl2027_DESY/etl.xml",
-            "Geometry/MTDTBCommonData/data/etl/etl2027_DESY/mtdStructureTopology.xml",
-            "Geometry/MTDTBCommonData/python/GeometryDD4hepExtendedETLTB2026Reco_SPS_cff.py",
-            "Geometry/MTDTBCommonData/python/GeometryDD4hepExtendedETLTB2026_SPS_cff.py",
-            "Geometry/MTDTBCommonData/python/GeometryDD4hepExtendedETLTB2027Reco_DESY_cff.py",
-            "Geometry/MTDTBCommonData/python/GeometryDD4hepExtendedETLTB2027_DESY_cff.py",
-            "Geometry/MTDTBCommonData/test/ETLTB2026_SPS_step1_cfg.py",
-            "Geometry/MTDTBCommonData/test/ETLTB2026_SPS_step2_cfg.py",
-            "Geometry/MTDTBCommonData/test/ETLTB2027_DESY_step1_cfg.py",
-            "Geometry/MTDTBCommonData/test/ETLTB2027_DESY_step2_cfg.py",
-            "Geometry/MTDTBCommonData/test/g4OverlapCheck_etltb2026_SPS_cfg.py",
-            "Geometry/MTDTBCommonData/test/g4OverlapCheck_etltb2027_DESY_cfg.py",
-            "Geometry/MTDTBCommonData/test/geometry_etltb2026_SPS_cfg.py",
-            "Geometry/MTDTBCommonData/test/geometry_etltb2027_DESY_cfg.py",
-            "Geometry/MTDTBCommonData/test/numbering_dd4hep_etltb2026_SPS_cfg.py",
-            "Geometry/MTDTBCommonData/test/numbering_dd4hep_etltb2027_DESY_cfg.py",
-            "Geometry/MTDTBCommonData/test/testETLTB2026_SPSinDD4hep.py",
-            "Geometry/MTDTBCommonData/test/testETLTB2027_DESYinDD4hep.py"
-        ],
-        "created_at": 1796202040,
-        "number": 52695,
-        "state": "open",
-        "updated_at": 1796202074
-    },
     "52696": {
         "base_branch": "master",
         "changed_files_names": [
