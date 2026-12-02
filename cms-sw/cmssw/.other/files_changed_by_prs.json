@@ -4608,14 +4608,21 @@
     "52689": {
         "base_branch": "master",
         "changed_files_names": [
+            "Calibration/Hotline/python/hotlineSkims_cff.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHtMhtPFPuppiCentralJetsQuadC30MaxEta2p4_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiHT_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiMHT_cfi.py",
+            "HLTrigger/Configuration/python/customizeHLTforCMSSW.py",
             "HLTrigger/JetMET/interface/HLTHtMhtProducer.h",
             "HLTrigger/JetMET/src/HLTHtMhtProducer.cc",
-            "HLTriggerOffline/Exotica/python/ExoticaValidation_cff.py"
+            "HLTriggerOffline/Exotica/python/ExoticaValidation_cff.py",
+            "RecoMET/METProducers/python/genMht_cff.py",
+            "Validation/RecoMET/python/METValidation_cfi.py"
         ],
         "created_at": 1796139684,
         "number": 52689,
         "state": "open",
-        "updated_at": 1796139715
+        "updated_at": 1796196338
     },
     "52692": {
         "base_branch": "master",
