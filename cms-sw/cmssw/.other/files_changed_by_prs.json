@@ -5458,5 +5458,29 @@
         "number": 52699,
         "state": "open",
         "updated_at": 1796216593
+    },
+    "52700": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HeterogeneousCore/MPICore/README.md",
+            "HeterogeneousCore/MPICore/plugins/BuildFile.xml",
+            "HeterogeneousCore/MPICore/plugins/alpaka/DumpSerialiserTypes.cc",
+            "HeterogeneousCore/MPICore/plugins/alpaka/MPIReceiverPortable.cc",
+            "HeterogeneousCore/MPICore/python/configuration_splitter/multiple_remotes_option_parser.py",
+            "HeterogeneousCore/MPICore/python/configuration_splitter/process_builders.py",
+            "HeterogeneousCore/MPICore/python/configuration_splitter/process_dump.py",
+            "HeterogeneousCore/MPICore/python/configuration_splitter/split_remote.py",
+            "HeterogeneousCore/MPICore/scripts/edmMpiSplitConfig",
+            "HeterogeneousCore/MPICore/test/split_only_consumed_products_cfg.py",
+            "HeterogeneousCore/MPICore/test/testSplitterSendsOnlyConsumedProducts.sh",
+            "HeterogeneousCore/MPIServices/BuildFile.xml",
+            "HeterogeneousCore/MPIServices/interface/MPIConsistencyChecker.h",
+            "HeterogeneousCore/MPIServices/plugins/MPIConsistencyChecker.cc",
+            "HeterogeneousCore/MPIServices/src/MPIConsistencyChecker.cc"
+        ],
+        "created_at": 1796217833,
+        "number": 52700,
+        "state": "open",
+        "updated_at": 1796217863
     }
 }
