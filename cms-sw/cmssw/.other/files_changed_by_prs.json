@@ -3204,6 +3204,7 @@
             "RecoTracker/PixelTrackFitting/plugins/alpaka/BLBFieldMapESProducerAlpaka.cc",
             "RecoTracker/PixelTrackFitting/plugins/alpaka/BLMaterialMapESProducerAlpaka.cc",
             "RecoTracker/PixelTrackFitting/python/PixelTracks_cff.py",
+            "RecoTracker/PixelTrackFitting/python/pixelTracksExtended_cfg.py",
             "RecoTracker/PixelTrackFitting/src/BLMaterialMapFile.cc",
             "RecoTracker/PixelTrackFitting/src/BLMaterialMapFingerprint.cc",
             "RecoTracker/PixelTrackFitting/src/ES_BLBFieldMap.cc",
@@ -3228,7 +3229,7 @@
         "created_at": 1794595371,
         "number": 52511,
         "state": "open",
-        "updated_at": 1796031046
+        "updated_at": 1796218860
     },
     "52512": {
         "base_branch": "CMSSW_20_0_X",
