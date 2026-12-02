@@ -5171,6 +5171,7 @@
             "FWCore/SharedMemory/test/test_channels_transitionTimeout.cc",
             "FWCore/SharedMemory/test/worker.h",
             "FWCore/Utilities/interface/Transition.h",
+            "FWCore/Utilities/interface/TransitionAction.h",
             "FastSimulation/CaloHitMakers/test/testEcalHitMaker.cc",
             "FastSimulation/CalorimeterProperties/src/CalorimetryConsumer.cc",
             "FastSimulation/MuonSimHitProducer/plugins/MuonSimHitProducer.cc",
@@ -5407,6 +5408,8 @@
             "RecoTracker/FinalTrackSelectors/plugins/TrackCandidateTopBottomHitFilter.cc",
             "RecoTracker/NuclearSeedGenerator/plugins/NuclearSeedsEDProducer.cc",
             "RecoTracker/PixelLowPtUtilities/test/ClusterShapeExtractor.cc",
+            "RecoTracker/PixelSeeding/plugins/alpaka/CAHitNtuplet.cc",
+            "RecoTracker/PixelSeeding/plugins/alpaka/CAOTRecHitsSoAConverter.cc",
             "RecoTracker/PixelTrackFitting/plugins/PixelTrackProducerFromSoAAlpaka.cc",
             "RecoTracker/SpecialSeedGenerators/src/CtfSpecialSeedGenerator.cc",
             "RecoTracker/TkNavigation/test/NavigationSchoolAnalyzer.cc",
@@ -5531,6 +5534,6 @@
         "created_at": 1796163410,
         "number": 52692,
         "state": "open",
-        "updated_at": 1796163431
+        "updated_at": 1796168814
     }
 }
