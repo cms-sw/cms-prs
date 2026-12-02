@@ -5535,5 +5535,30 @@
         "number": 52696,
         "state": "open",
         "updated_at": 1796202691
+    },
+    "52697": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DataFormats/FTLRecHit/interface/BTLBaseRecHit.h",
+            "DataFormats/FTLRecHit/interface/BTLRecHit.h",
+            "DataFormats/FTLRecHit/interface/ETLBaseRecHit.h",
+            "DataFormats/FTLRecHit/interface/ETLRecHit.h",
+            "DataFormats/FTLRecHit/interface/MTDBaseRecHitCollections.h",
+            "DataFormats/FTLRecHit/interface/MTDRecHitCollections.h",
+            "DataFormats/FTLRecHit/src/classes.h",
+            "DataFormats/FTLRecHit/src/classes_def.xml",
+            "RecoLocalFastTime/Configuration/python/RecoLocalFastTime_EventContent_cff.py",
+            "RecoLocalFastTime/Configuration/python/RecoLocalFastTime_cff.py",
+            "RecoLocalFastTime/FTLRecProducers/plugins/BTLBaseRecHitSoAToAoSProducer.cc",
+            "RecoLocalFastTime/FTLRecProducers/plugins/BTLRecHitSoAToAoSProducer.cc",
+            "RecoLocalFastTime/FTLRecProducers/plugins/ETLBaseRecHitSoAToAoSProducer.cc",
+            "RecoLocalFastTime/FTLRecProducers/plugins/ETLRecHitSoAToAoSProducer.cc",
+            "RecoLocalFastTime/FTLRecProducers/python/btlRecHitsAoS_cfi.py",
+            "RecoLocalFastTime/FTLRecProducers/python/etlRecHitsAoS_cfi.py"
+        ],
+        "created_at": 1796203492,
+        "number": 52697,
+        "state": "open",
+        "updated_at": 1796203519
     }
 }
