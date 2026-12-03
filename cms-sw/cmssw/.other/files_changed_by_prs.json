@@ -4547,5 +4547,41 @@
         "number": 52727,
         "state": "open",
         "updated_at": 1796317072
+    },
+    "52728": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "FWCore/Framework/interface/ConsumesCollector.h",
+            "FWCore/Framework/interface/EDConsumerBase.h",
+            "FWCore/Framework/interface/maker/ModuleTransitionWorker.h",
+            "FWCore/Framework/interface/maker/TransitionWorkerBase.h",
+            "FWCore/Framework/interface/stream/EDAnalyzerAdaptorBase.h",
+            "FWCore/Framework/interface/stream/ProducingModuleAdaptorBase.h",
+            "FWCore/Framework/src/EDConsumerBase.cc",
+            "FWCore/Framework/src/TransitionWorkerBase.cc",
+            "FWCore/Framework/src/stream/EDAnalyzerAdaptorBase.cc",
+            "FWCore/Framework/src/stream/ProducingModuleAdaptorBase.cc",
+            "FWCore/Framework/test/checkForModuleDependencyCorrectness_t.catch2.cc",
+            "FWCore/Framework/test/edconsumerbase_t.catch2.cc",
+            "FWCore/Framework/test/stubs/TestGlobalAnalyzers.cc",
+            "FWCore/Framework/test/stubs/TestGlobalFilters.cc",
+            "FWCore/Framework/test/stubs/TestGlobalProducers.cc",
+            "FWCore/Framework/test/stubs/TestLimitedAnalyzers.cc",
+            "FWCore/Framework/test/stubs/TestLimitedFilters.cc",
+            "FWCore/Framework/test/stubs/TestLimitedProducers.cc",
+            "FWCore/Framework/test/stubs/TestModuleDelete.cc",
+            "FWCore/Framework/test/stubs/TestOneAnalyzers.cc",
+            "FWCore/Framework/test/stubs/TestOneFilters.cc",
+            "FWCore/Framework/test/stubs/TestOneProducers.cc",
+            "FWCore/Framework/test/stubs/TestStreamAnalyzers.cc",
+            "FWCore/Framework/test/stubs/TestStreamFilters.cc",
+            "FWCore/Framework/test/stubs/TestStreamProducers.cc",
+            "FWCore/ServiceRegistry/interface/ModuleConsumesInfo.h",
+            "FWCore/ServiceRegistry/src/ModuleConsumesInfo.cc"
+        ],
+        "created_at": 1796320665,
+        "number": 52728,
+        "state": "open",
+        "updated_at": 1796320701
     }
 }
