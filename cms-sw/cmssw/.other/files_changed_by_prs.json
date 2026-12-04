@@ -4712,5 +4712,42 @@
         "number": 52741,
         "state": "open",
         "updated_at": 1796411589
+    },
+    "52742": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "Alignment/MillePedeAlignmentAlgorithm/plugins/MillePedeFileExtractor.cc",
+            "CalibTracker/SiPixelQuality/plugins/SiPixelStatusHarvester.cc",
+            "CalibTracker/SiPixelQuality/src/SiPixelStatusManager.cc",
+            "Calibration/IsolatedParticles/plugins/IsoTrig.cc",
+            "Calibration/IsolatedParticles/plugins/StudyCaloResponse.cc",
+            "Calibration/LumiAlCaRecoProducers/plugins/CorrPCCProducer.cc",
+            "Calibration/LumiAlCaRecoProducers/plugins/PixelClusterCountsAuditor.cc",
+            "Calibration/LumiAlCaRecoProducers/plugins/RawPCCProducer.cc",
+            "Calibration/TkAlCaRecoProducers/src/AlcaBeamSpotManager.cc",
+            "CommonTools/TriggerUtils/src/PrescaleWeightProvider.cc",
+            "DPGAnalysis/SiStripTools/plugins/TrackCount.cc",
+            "DPGAnalysis/SiStripTools/src/DigiLumiCorrHistogramMaker.cc",
+            "DQM/Physics/src/BPhysicsOniaDQM.cc",
+            "DQM/Physics/src/BPhysicsOniaDQM.h",
+            "DQM/PixelLumi/plugins/BrilClient.cc",
+            "DQM/TrackingMonitor/interface/GetLumi.h",
+            "DQM/TrackingMonitor/src/GetLumi.cc",
+            "DQMServices/Components/plugins/DQMLumiMonitor.cc",
+            "DQMServices/Components/plugins/EDMtoMEConverter.cc",
+            "FWCore/Framework/interface/ConsumesCollector.h",
+            "FWCore/Framework/interface/EDConsumerBase.h",
+            "FWCore/Framework/test/stubs/TestModuleDelete.cc",
+            "FWCore/Framework/test/stubs/ToyAnalyzers.cc",
+            "GeneratorInterface/RivetInterface/plugins/RivetAnalyzer.cc",
+            "HLTrigger/HLTanalyzers/plugins/EventHeader.cc",
+            "PhysicsTools/NanoAOD/plugins/GenWeightsTableProducer.cc",
+            "PhysicsTools/PatAlgos/plugins/PATTriggerEventProducer.cc",
+            "Validation/RecoVertex/src/VertexHistogramMaker.cc"
+        ],
+        "created_at": 1796417821,
+        "number": 52742,
+        "state": "open",
+        "updated_at": 1796417857
     }
 }
