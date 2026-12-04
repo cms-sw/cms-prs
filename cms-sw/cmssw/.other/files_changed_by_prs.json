@@ -3607,6 +3607,8 @@
             "Configuration/ProcessModifiers/python/phase2MuonSeedsSelector_cff.py",
             "Configuration/PyReleaseValidation/README.md",
             "Configuration/PyReleaseValidation/python/upgradeWorkflowComponents.py",
+            "DPGAnalysis/MuonTools/plugins/BuildFile.xml",
+            "DPGAnalysis/MuonTools/plugins/L1TkMuStubFlatTableProducer.cc",
             "DPGAnalysis/MuonTools/python/muNtupleProducerHlt_cff.py",
             "DPGAnalysis/MuonTools/python/nano_mu_hlt_cff.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltL2MuonSeedsFromL1TkMuon_cfi.py",
@@ -3645,7 +3647,6 @@
             "HLTrigger/Configuration/python/HLT_75e33_timing_cff.py",
             "HLTrigger/Configuration/python/HLT_NGTScouting_cff.py",
             "HLTrigger/Configuration/python/HLTrigger_EventContent_cff.py",
-            "PhysicsTools/NanoAOD/plugins/L1TkMuStubFlatTableProducer.cc",
             "PhysicsTools/NanoAOD/python/autoNANO.py",
             "RecoMuon/L2MuonSeedGenerator/plugins/Phase2L2MuonSeedCreator.cc",
             "RecoMuon/L2MuonSeedGenerator/plugins/Phase2L2MuonSeedCreator.h",
@@ -3663,7 +3664,7 @@
         "created_at": 1795080385,
         "number": 52566,
         "state": "open",
-        "updated_at": 1796043203
+        "updated_at": 1796378476
     },
     "52572": {
         "base_branch": "master",
