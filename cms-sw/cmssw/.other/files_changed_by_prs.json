@@ -3752,9 +3752,11 @@
             "IOPool/Output/src/RootOutputFile.cc",
             "IOPool/Output/test/BuildFile.xml",
             "IOPool/Output/test/FileBlockNotificationTest.cc",
-            "IOPool/Output/test/PoolFileBlockTransitionTest.cc",
+            "IOPool/Output/test/TransitionValueTestModules.cc",
             "IOPool/Output/test/checkPoolFileBlockTransition.py",
-            "IOPool/Output/test/poolFileBlockTransition_cfg.py",
+            "IOPool/Output/test/poolFileBlockTransitionMerge_cfg.py",
+            "IOPool/Output/test/poolFileBlockTransitionProduce_cfg.py",
+            "IOPool/Output/test/poolFileBlockTransitionRead_cfg.py",
             "IOPool/Output/test/poolLayout_cfg.py",
             "IOPool/Output/test/testPoolFileBlockTransition.sh",
             "IOPool/Output/test/testPoolLayout.sh",
@@ -3771,7 +3773,7 @@
         "created_at": 1795197638,
         "number": 52612,
         "state": "open",
-        "updated_at": 1795203982
+        "updated_at": 1796408693
     },
     "52637": {
         "base_branch": "master",
