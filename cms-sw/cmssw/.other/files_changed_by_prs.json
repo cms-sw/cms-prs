@@ -4614,5 +4614,20 @@
         "number": 52732,
         "state": "open",
         "updated_at": 1796369401
+    },
+    "52733": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiCentralJetsQuad30HT200MaxEta2p4_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiCentralJetsQuad30HT330MaxEta2p4_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiHT1070_cfi.py",
+            "HLTrigger/Configuration/python/customizeHLTforCMSSW.py",
+            "HLTrigger/JetMET/interface/HLTHtMhtFilter.h",
+            "HLTrigger/JetMET/src/HLTHtMhtFilter.cc"
+        ],
+        "created_at": 1796371365,
+        "number": 52733,
+        "state": "open",
+        "updated_at": 1796371390
     }
 }
