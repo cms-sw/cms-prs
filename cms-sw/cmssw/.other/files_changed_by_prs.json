@@ -4603,5 +4603,22 @@
         "number": 52744,
         "state": "open",
         "updated_at": 1796491592
+    },
+    "52745": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "Configuration/PyReleaseValidation/python/upgradeWorkflowComponents.py",
+            "Validation/Configuration/python/globalValidation_cff.py",
+            "Validation/MuonRPCDigis/BuildFile.xml",
+            "Validation/MuonRPCDigis/interface/IRPCDigiValid.h",
+            "Validation/MuonRPCDigis/interface/RPCDigiPhase2Valid.h",
+            "Validation/MuonRPCDigis/python/validationMuonRPCDigis_cfi.py",
+            "Validation/MuonRPCDigis/src/IRPCDigiValid.cc",
+            "Validation/MuonRPCDigis/src/RPCDigiPhase2Valid.cc"
+        ],
+        "created_at": 1796616039,
+        "number": 52745,
+        "state": "open",
+        "updated_at": 1796616070
     }
 }
