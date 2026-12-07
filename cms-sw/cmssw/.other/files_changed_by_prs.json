@@ -3233,6 +3233,7 @@
             "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hltTiclGeomESProducer_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hltTiclGeomWithBarrelESProducer_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltBarrelLayerClustersEBL1Seeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltBarrelLayerClustersEBMuonSeeded_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltBarrelLayerClustersEB_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltBarrelLayerClustersHB_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltEgammaHGCALIDVarsL1Seeded_cfi.py",
@@ -3308,7 +3309,7 @@
         "created_at": 1794921849,
         "number": 52541,
         "state": "open",
-        "updated_at": 1796294043
+        "updated_at": 1796657720
     },
     "52546": {
         "base_branch": "CMSSW_17_1_X",
