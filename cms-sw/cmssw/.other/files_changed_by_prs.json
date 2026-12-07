@@ -2625,6 +2625,9 @@
         "base_branch": "master",
         "changed_files_names": [
             "DataFormats/Phase2TrackerCluster/src/classes_def.xml",
+            "Geometry/TrackerGeometryBuilder/interface/RectangularPixelPhase2LocalCoordinate.h",
+            "Geometry/TrackerGeometryBuilder/interface/RectangularPixelPhase2Topology.h",
+            "Geometry/TrackerGeometryBuilder/src/RectangularPixelPhase2Topology.cc",
             "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hltESPPhase2OTCAModuleParams_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltPhase2OtCAHitsSoA_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltPhase2OtRecHitsSoA_cfi.py",
@@ -2662,7 +2665,7 @@
         "created_at": 1794013693,
         "number": 52425,
         "state": "open",
-        "updated_at": 1795546255
+        "updated_at": 1796673635
     },
     "52459": {
         "base_branch": "master",
