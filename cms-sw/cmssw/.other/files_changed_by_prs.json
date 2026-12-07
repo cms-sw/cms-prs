@@ -4379,5 +4379,23 @@
         "number": 52751,
         "state": "open",
         "updated_at": 1796664913
+    },
+    "52752": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltInitialStepTrackCandidatesMkFit_cfi.py",
+            "RecoTracker/IterativeTracking/python/HighPtTripletStep_cff.py",
+            "RecoTracker/IterativeTracking/python/InitialStepPreSplitting_cff.py",
+            "RecoTracker/IterativeTracking/python/InitialStep_cff.py",
+            "RecoTracker/MkFit/plugins/MkFitOutputConverter.cc",
+            "RecoTracker/MkFit/plugins/MkFitOutputTrackConverter.cc",
+            "RecoTracker/MkFit/plugins/MkFitProducer.cc",
+            "RecoTracker/MkFitCMS/interface/runFunctions.h",
+            "RecoTracker/MkFitCMS/src/runFunctions.cc"
+        ],
+        "created_at": 1796665814,
+        "number": 52752,
+        "state": "open",
+        "updated_at": 1796665848
     }
 }
