@@ -4336,5 +4336,20 @@
         "number": 52747,
         "state": "open",
         "updated_at": 1796653342
+    },
+    "52748": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_NGTScouting_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_PFScouting_cfi.py",
+            "HLTrigger/NGTScouting/plugins/BuildFile.xml",
+            "HLTrigger/NGTScouting/plugins/HLTMuonTableProducer.cc",
+            "HLTrigger/NGTScouting/python/HLTNanoProducer_cff.py",
+            "HLTrigger/NGTScouting/python/hltMuons_cfi.py"
+        ],
+        "created_at": 1796654911,
+        "number": 52748,
+        "state": "open",
+        "updated_at": 1796654943
     }
 }
