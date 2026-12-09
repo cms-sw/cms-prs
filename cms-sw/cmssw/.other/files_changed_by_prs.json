@@ -4355,5 +4355,28 @@
         "number": 52771,
         "state": "open",
         "updated_at": 1796770635
+    },
+    "52772": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DPGAnalysis/HGCalNanoAOD/plugins/TICLCandidateExtraTableProducer.cc",
+            "DPGAnalysis/HGCalNanoAOD/test/BuildFile.xml",
+            "DPGAnalysis/HGCalNanoAOD/test/TICLCandidateNanoTestProducer.cc",
+            "DPGAnalysis/HGCalNanoAOD/test/checkTICLCandidateExtraTable.py",
+            "DPGAnalysis/HGCalNanoAOD/test/testTICLCandidateExtraTable_cfg.py",
+            "DPGAnalysis/HGCalNanoAOD/test/test_TICLCandidateExtraTable.sh",
+            "Validation/HGCalValidation/interface/TICLCandidateValidator.h",
+            "Validation/HGCalValidation/src/TICLCandidateValidator.cc",
+            "Validation/HGCalValidation/test/BuildFile.xml",
+            "Validation/HGCalValidation/test/TICLCandidateValidatorTestAnalyzer.cc",
+            "Validation/HGCalValidation/test/TICLCandidateValidatorTestProducer.cc",
+            "Validation/HGCalValidation/test/testTICLCandidateValidator_cfg.py",
+            "Validation/HGCalValidation/test/test_TICLCandidateValidator.sh",
+            "Validation/TICLValidation/plugins/TICLDumper.cc"
+        ],
+        "created_at": 1796771530,
+        "number": 52772,
+        "state": "open",
+        "updated_at": 1796771559
     }
 }
