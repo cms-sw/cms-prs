@@ -4434,5 +4434,17 @@
         "number": 52777,
         "state": "open",
         "updated_at": 1796806915
+    },
+    "52778": {
+        "base_branch": "CMSSW_17_0_X",
+        "changed_files_names": [
+            "Configuration/Skimming/python/PbPb_JetSkim_cff.py",
+            "Configuration/Skimming/python/Skims_PbPb_cff.py",
+            "Configuration/Skimming/python/autoSkim.py"
+        ],
+        "created_at": 1796815839,
+        "number": 52778,
+        "state": "open",
+        "updated_at": 1796815869
     }
 }
