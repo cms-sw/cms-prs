@@ -4051,11 +4051,9 @@
             "Alignment/MillePedeAlignmentAlgorithm/plugins/MillePedeFileExtractor.cc",
             "Alignment/MillePedeAlignmentAlgorithm/plugins/MillePedeFileExtractor.h",
             "CalibTracker/SiPixelQuality/interface/SiPixelStatusManager.h",
-            "CalibTracker/SiPixelQuality/plugins/SiPixelStatusHarvester.cc",
             "CalibTracker/SiPixelQuality/src/SiPixelStatusManager.cc",
             "Calibration/HcalAlCaRecoProducers/plugins/AlCaHOCalibProducer.cc",
             "Calibration/IsolatedParticles/plugins/IsoTrig.cc",
-            "Calibration/IsolatedParticles/plugins/StudyCaloResponse.cc",
             "Calibration/LumiAlCaRecoProducers/plugins/CorrPCCProducer.cc",
             "Calibration/LumiAlCaRecoProducers/plugins/PixelClusterCountsAuditor.cc",
             "Calibration/LumiAlCaRecoProducers/plugins/RawPCCProducer.cc",
@@ -4069,8 +4067,6 @@
             "DPGAnalysis/SiStripTools/plugins/TrackCount.cc",
             "DPGAnalysis/SiStripTools/src/DigiLumiCorrHistogramMaker.cc",
             "DPGAnalysis/SiStripTools/src/RunHistogramManager.cc",
-            "DQM/Physics/src/BPhysicsOniaDQM.cc",
-            "DQM/Physics/src/BPhysicsOniaDQM.h",
             "DQM/PixelLumi/plugins/BrilClient.cc",
             "DQM/PixelLumi/plugins/BrilClient.h",
             "DQM/SiStripMonitorClient/plugins/SiStripCertificationInfo.cc",
@@ -4185,7 +4181,7 @@
         "created_at": 1796754942,
         "number": 52769,
         "state": "open",
-        "updated_at": 1796798641
+        "updated_at": 1796832387
     },
     "52770": {
         "base_branch": "master",
