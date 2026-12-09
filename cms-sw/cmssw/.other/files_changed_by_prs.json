@@ -4390,5 +4390,27 @@
         "number": 52773,
         "state": "open",
         "updated_at": 1796781245
+    },
+    "52774": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "CondFormats/HGCalObjects/interface/HGCalConfiguration.h",
+            "CondFormats/HGCalObjects/interface/HGCalECONDZSParamSoA.h",
+            "CondFormats/HGCalObjects/interface/HGCalECONDZSParameterHost.h",
+            "CondFormats/HGCalObjects/interface/alpaka/HGCalECONDZSParameterDevice.h",
+            "CondFormats/HGCalObjects/src/T_EventSetup_HGCalECONDZSParameterHost.cc",
+            "CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalECONDZSParameterDevice.cc",
+            "EventFilter/HGCalRawToDigi/plugins/BuildFile.xml",
+            "EventFilter/HGCalRawToDigi/plugins/HGCalFEDRawDataPacker.cc",
+            "RecoLocalCalo/HGCalRecAlgos/plugins/HGCalConfigurationESProducer.cc",
+            "RecoLocalCalo/HGCalRecAlgos/plugins/alpaka/HGCalECONDZSParamESProducer.cc",
+            "SimCalorimetry/HGCalSimAlgos/interface/HGCalRawDataPackingTools.h",
+            "SimCalorimetry/HGCalSimAlgos/interface/SlinkTypes.h",
+            "SimCalorimetry/HGCalSimAlgos/src/HGCalRawDataPackingTools.cc"
+        ],
+        "created_at": 1796789524,
+        "number": 52774,
+        "state": "open",
+        "updated_at": 1796789548
     }
 }
