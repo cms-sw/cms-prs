@@ -4848,5 +4848,19 @@
         "number": 52781,
         "state": "open",
         "updated_at": 1796824410
+    },
+    "52782": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DQMOffline/JetMET/python/metDQMConfig_cfi.py",
+            "Validation/RecoJets/plugins/JetTester.cc",
+            "Validation/RecoJets/plugins/JetTester.h",
+            "Validation/RecoJets/python/JetValidation_cff.py",
+            "Validation/RecoJets/python/JetValidation_cfi.py"
+        ],
+        "created_at": 1796824694,
+        "number": 52782,
+        "state": "open",
+        "updated_at": 1796824721
     }
 }
