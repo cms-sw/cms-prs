@@ -3684,12 +3684,9 @@
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiHT_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltPFPuppiMHT_cfi.py",
             "HLTrigger/Configuration/python/customizeHLTforCMSSW.py",
-            "HLTrigger/JetMET/interface/HLTHtMhtProducer.h",
-            "HLTrigger/JetMET/interface/HLTMinDPhiMETFilter.h",
-            "HLTrigger/JetMET/interface/HLTTrackMETProducer.h",
-            "HLTrigger/JetMET/src/HLTHtMhtProducer.cc",
-            "HLTrigger/JetMET/src/HLTMinDPhiMETFilter.cc",
-            "HLTrigger/JetMET/src/HLTTrackMETProducer.cc",
+            "HLTrigger/JetMET/plugins/HLTHtMhtProducer.cc",
+            "HLTrigger/JetMET/plugins/HLTMinDPhiMETFilter.cc",
+            "HLTrigger/JetMET/plugins/HLTTrackMETProducer.cc",
             "HLTriggerOffline/Exotica/python/ExoticaValidation_cff.py",
             "L1Trigger/L1TNtuples/plugins/L1TPFMetNoMuProducer.cc",
             "RecoMET/METProducers/python/genMht_cff.py",
@@ -3698,7 +3695,7 @@
         "created_at": 1796139684,
         "number": 52689,
         "state": "open",
-        "updated_at": 1796200124
+        "updated_at": 1796807429
     },
     "52697": {
         "base_branch": "master",
