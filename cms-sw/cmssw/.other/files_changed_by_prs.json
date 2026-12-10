@@ -1693,13 +1693,18 @@
             "HeterogeneousCore/MPICore/plugins/alpaka/MPISenderPortable.cc",
             "HeterogeneousCore/MPICore/test/controller_soa_device_cfg.py",
             "HeterogeneousCore/MPICore/test/follower_soa_device_cfg.py",
+            "HeterogeneousCore/TrivialSerialisation/interface/alpaka/Serialiser.h",
+            "HeterogeneousCore/TrivialSerialisation/interface/alpaka/SerialiserBase.h",
+            "HeterogeneousCore/TrivialSerialisation/interface/alpaka/Writer.h",
             "HeterogeneousCore/TrivialSerialisation/plugins/alpaka/GenericClonerPortable.cc",
+            "HeterogeneousCore/TrivialSerialisation/test/BuildFile.xml",
+            "HeterogeneousCore/TrivialSerialisation/test/alpaka/test_catch2_portableCollectionsSerialiserPluginFactory.dev.cc",
             "HeterogeneousCore/TrivialSerialisation/test/testGenericClonerPortable_cfg.py"
         ],
         "created_at": 1788454453,
         "number": 51828,
         "state": "open",
-        "updated_at": 1796824503
+        "updated_at": 1796909940
     },
     "51832": {
         "base_branch": "master",
