@@ -4435,5 +4435,20 @@
         "number": 52803,
         "state": "open",
         "updated_at": 1796932673
+    },
+    "52804": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "RecoTracker/FinalTrackSelectors/interface/TrackTorchClassifierFeaturesSoA.h",
+            "RecoTracker/FinalTrackSelectors/plugins/TrackTorchClassifierFromSoA.cc",
+            "RecoTracker/FinalTrackSelectors/plugins/alpaka/TrackFeatureExtractor.cc",
+            "RecoTracker/FinalTrackSelectors/plugins/alpaka/TrackTorchClassifierAlpaka.cc",
+            "RecoTracker/IterativeTracking/python/HighPtTripletStep_cff.py",
+            "RecoTracker/IterativeTracking/python/trackTorchMVAClassifierQualityCuts.py"
+        ],
+        "created_at": 1796936078,
+        "number": 52804,
+        "state": "open",
+        "updated_at": 1796936111
     }
 }
