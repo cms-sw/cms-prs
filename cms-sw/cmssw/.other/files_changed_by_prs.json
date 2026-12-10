@@ -4441,5 +4441,24 @@
         "number": 52801,
         "state": "open",
         "updated_at": 1796928882
+    },
+    "52802": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DataFormats/Phase2TrackerDigi/interface/Phase2ITBitReader.h",
+            "DataFormats/Phase2TrackerDigi/interface/Phase2ITChip.h",
+            "DataFormats/Phase2TrackerDigi/interface/Phase2ITQCore.h",
+            "DataFormats/Phase2TrackerDigi/src/Phase2ITChip.cc",
+            "DataFormats/Phase2TrackerDigi/src/Phase2ITQCore.cc",
+            "EventFilter/Phase2PixelRawToDigi/interface/Phase2ITUnpacker.h",
+            "EventFilter/Phase2PixelRawToDigi/plugins/RawToPixelProducer.cc",
+            "EventFilter/Phase2TrackerRawToDigi/test/ClusterAnalyzer_cfg.py",
+            "EventFilter/Phase2TrackerRawToDigi/test/Phase2OTClusterAnalyzer.cc",
+            "EventFilter/Phase2TrackerRawToDigi/test/ClusterAnalyzer.cc"
+        ],
+        "created_at": 1796929897,
+        "number": 52802,
+        "state": "open",
+        "updated_at": 1796929928
     }
 }
