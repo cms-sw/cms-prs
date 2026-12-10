@@ -4311,5 +4311,24 @@
         "number": 52793,
         "state": "open",
         "updated_at": 1796908130
+    },
+    "52794": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "L1Trigger/L1TML/BuildFile.xml",
+            "L1Trigger/L1TML/interface/AlkaidModel.h",
+            "L1Trigger/L1TML/src/AlkaidModel.cc",
+            "L1Trigger/L1TML/test/BuildFile.xml",
+            "L1Trigger/L1TML/test/data/alkaid_test_model.json",
+            "L1Trigger/L1TML/test/make_alkaid_test_model.py",
+            "L1Trigger/L1TML/test/testAlkaidModel.cppunit.cc",
+            "L1Trigger/Phase2L1GT/plugins/BuildFile.xml",
+            "L1Trigger/Phase2L1GT/plugins/L1GTScoreProducer.cc",
+            "L1Trigger/Phase2L1GT/test/test_GT_ml.py"
+        ],
+        "created_at": 1796913620,
+        "number": 52794,
+        "state": "open",
+        "updated_at": 1796913655
     }
 }
