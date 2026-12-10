@@ -3809,9 +3809,6 @@
             "DQM/SiStripMonitorClient/plugins/SiStripOfflineDQM.cc",
             "DQM/TrackingMonitor/interface/GetLumi.h",
             "DQM/TrackingMonitor/src/GetLumi.cc",
-            "DQM/TrackingMonitor/test/BuildFile.xml",
-            "DQM/TrackingMonitor/test/testGetLumiModules.cc",
-            "DQM/TrackingMonitor/test/testGetLumi_cfg.py",
             "DQMServices/Components/plugins/DQMFileSaver.cc",
             "DQMServices/Components/plugins/DQMLumiMonitor.cc",
             "DQMServices/Components/plugins/EDMtoMEConverter.cc",
@@ -3918,7 +3915,7 @@
         "created_at": 1796754942,
         "number": 52769,
         "state": "open",
-        "updated_at": 1796846469
+        "updated_at": 1796932839
     },
     "52770": {
         "base_branch": "master",
