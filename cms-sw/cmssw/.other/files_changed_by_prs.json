@@ -4001,6 +4001,7 @@
             "CondFormats/HGCalObjects/interface/alpaka/HGCalECONDZSParameterDevice.h",
             "CondFormats/HGCalObjects/src/T_EventSetup_HGCalECONDZSParameterHost.cc",
             "CondFormats/HGCalObjects/src/alpaka/T_EventSetup_HGCalECONDZSParameterDevice.cc",
+            "DataFormats/HGCalDigi/interface/HGCalRawDataDefinitions.h",
             "EventFilter/HGCalRawToDigi/plugins/BuildFile.xml",
             "EventFilter/HGCalRawToDigi/plugins/HGCalFEDRawDataPacker.cc",
             "RecoLocalCalo/HGCalRecAlgos/plugins/HGCalConfigurationESProducer.cc",
@@ -4013,7 +4014,7 @@
         "created_at": 1796789524,
         "number": 52774,
         "state": "open",
-        "updated_at": 1796831793
+        "updated_at": 1796906277
     },
     "52775": {
         "base_branch": "master",
