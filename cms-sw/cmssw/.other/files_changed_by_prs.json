@@ -3465,17 +3465,22 @@
             "HeterogeneousCore/MPICore/python/configuration_splitter/process_dump.py",
             "HeterogeneousCore/MPICore/python/configuration_splitter/split_remote.py",
             "HeterogeneousCore/MPICore/scripts/edmMpiSplitConfig",
+            "HeterogeneousCore/MPICore/test/BuildFile.xml",
+            "HeterogeneousCore/MPICore/test/device_check_cfg.py",
             "HeterogeneousCore/MPICore/test/split_only_consumed_products_cfg.py",
+            "HeterogeneousCore/MPICore/test/testMPIConsistencyCheckerDeviceProducts.sh",
             "HeterogeneousCore/MPICore/test/testSplitterSendsOnlyConsumedProducts.sh",
             "HeterogeneousCore/MPIServices/BuildFile.xml",
             "HeterogeneousCore/MPIServices/interface/MPIConsistencyChecker.h",
+            "HeterogeneousCore/MPIServices/interface/MPIService.h",
             "HeterogeneousCore/MPIServices/plugins/MPIConsistencyChecker.cc",
-            "HeterogeneousCore/MPIServices/src/MPIConsistencyChecker.cc"
+            "HeterogeneousCore/MPIServices/src/MPIConsistencyChecker.cc",
+            "HeterogeneousCore/MPIServices/src/MPIService.cc"
         ],
         "created_at": 1796217833,
         "number": 52700,
         "state": "open",
-        "updated_at": 1796829328
+        "updated_at": 1796980937
     },
     "52705": {
         "base_branch": "master",
