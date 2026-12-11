@@ -4448,5 +4448,18 @@
         "number": 52806,
         "state": "open",
         "updated_at": 1796984187
+    },
+    "52807": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HeterogeneousCore/MPICore/plugins/BuildFile.xml",
+            "HeterogeneousCore/MPICore/plugins/alpaka/MPISenderPortable.cc",
+            "HeterogeneousCore/MPICore/test/controller_soa_device_cfg.py",
+            "HeterogeneousCore/MPICore/test/follower_soa_device_cfg.py"
+        ],
+        "created_at": 1796984544,
+        "number": 52807,
+        "state": "open",
+        "updated_at": 1796984571
     }
 }
