@@ -3120,6 +3120,7 @@
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltHGCalRecHitL1Seeded_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltHGCalRecHit_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltHGCalUncalibRecHitL1Seeded_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHGCalUncalibRecHitMuonSeeded_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltHGCalUncalibRecHit_cfi.py",
             "RecoLocalCalo/HGCalRecAlgos/interface/HGCalUncalibRecHitRecWeightsAlgo.h",
             "RecoLocalCalo/HGCalRecProducers/plugins/BuildFile.xml",
@@ -3133,7 +3134,7 @@
         "created_at": 1795096064,
         "number": 52572,
         "state": "open",
-        "updated_at": 1796826952
+        "updated_at": 1797031292
     },
     "52573": {
         "base_branch": "master",
