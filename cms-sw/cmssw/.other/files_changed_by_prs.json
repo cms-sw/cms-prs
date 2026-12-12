@@ -4588,5 +4588,23 @@
         "number": 52811,
         "state": "open",
         "updated_at": 1797010216
+    },
+    "52812": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/NGTScouting/interface/pfCandidateTrackIndex.h",
+            "HLTrigger/NGTScouting/plugins/HLTPFCandidateExtraTableProducer.cc",
+            "HLTrigger/NGTScouting/plugins/HLTVertexTableProducer.cc",
+            "HLTrigger/NGTScouting/python/HLTNanoProducer_cff.py",
+            "HLTrigger/NGTScouting/python/hltElectrons_cfi.py",
+            "HLTrigger/NGTScouting/python/hltJets_cfi.py",
+            "HLTrigger/NGTScouting/python/hltNanoDQM_cff.py",
+            "HLTrigger/NGTScouting/python/hltPhotons_cfi.py",
+            "HLTrigger/NGTScouting/python/hltTriggerObjects_cff.py"
+        ],
+        "created_at": 1797041731,
+        "number": 52812,
+        "state": "open",
+        "updated_at": 1797041755
     }
 }
