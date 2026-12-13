@@ -1802,11 +1802,9 @@
     "52008": {
         "base_branch": "master",
         "changed_files_names": [
-            "Configuration/EventContent/python/EventContent_cff.py",
             "HLTrigger/Configuration/python/HLTrigger_EventContent_cff.py",
             "HLTriggerOffline/Common/python/HLTValidationHarvest_cff.py",
             "HLTriggerOffline/Common/python/HLTValidation_cff.py",
-            "SimCalorimetry/TICLSimProducers/python/HLTSimTracksters_cff.py",
             "Validation/Configuration/python/hgcalSimValid_cff.py",
             "Validation/Configuration/python/hltHGCalSimValid_cff.py",
             "Validation/Configuration/python/postValidation_cff.py",
@@ -1819,7 +1817,7 @@
         "created_at": 1790664242,
         "number": 52008,
         "state": "open",
-        "updated_at": 1797157561
+        "updated_at": 1797158356
     },
     "52010": {
         "base_branch": "master",
