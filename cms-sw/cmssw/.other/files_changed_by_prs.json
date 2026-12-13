@@ -1810,14 +1810,16 @@
             "Validation/Configuration/python/postValidation_cff.py",
             "Validation/RecoTau/plugins/BuildFile.xml",
             "Validation/RecoTau/plugins/ticlTauValidator.cc",
+            "Validation/RecoTau/python/ticlTauPostValidation_cff.py",
             "Validation/RecoTau/python/ticlTauPostValidation_cfi.py",
+            "Validation/RecoTau/python/ticlTauValidation_cff.py",
             "Validation/RecoTau/python/ticlTauValidation_cfi.py",
             "Validation/RecoTau/scripts/makeTiclTauValidationPlots.py"
         ],
         "created_at": 1790664242,
         "number": 52008,
         "state": "open",
-        "updated_at": 1797158356
+        "updated_at": 1797194302
     },
     "52010": {
         "base_branch": "master",
