@@ -4133,6 +4133,9 @@
         "base_branch": "master",
         "changed_files_names": [
             "DQMOffline/Trigger/python/HeterogeneousMonitoring_cff.py",
+            "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hcalMahiConditionsESProducer_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hcalRecoParamWithPulseShapeESProducer_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hcalSiPMCharacteristicsESProducer_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hltESPPFRecHitHCALParams_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/eventsetup/hltESPPFRecHitHCALTopology_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltHbheRecoSoA_cfi.py",
@@ -4143,6 +4146,7 @@
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltParticleFlowClusterHCAL_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltParticleFlowRecHitHBHESoA_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/modules/hltParticleFlowRecHitHBHE_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DQM_HCALHeterogeneousValidation_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTDoLocalHcalSequence_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTEGammaDoLocalHcalSequence_cfi.py",
             "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTPFClusteringForEgammaUnseededSequence_cfi.py",
@@ -4159,7 +4163,7 @@
         "created_at": 1796904835,
         "number": 52791,
         "state": "open",
-        "updated_at": 1796994839
+        "updated_at": 1797246769
     },
     "52793": {
         "base_branch": "master",
