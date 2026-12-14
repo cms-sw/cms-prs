@@ -4887,5 +4887,17 @@
         "number": 52836,
         "state": "open",
         "updated_at": 1797284825
+    },
+    "52837": {
+        "base_branch": "CMSSW_14_1_X",
+        "changed_files_names": [
+            "SimG4Core/Application/interface/RunManagerMTWorker.h",
+            "SimG4Core/Application/python/g4SimHits_cfi.py",
+            "SimG4Core/Application/src/RunManagerMTWorker.cc"
+        ],
+        "created_at": 1797284809,
+        "number": 52837,
+        "state": "open",
+        "updated_at": 1797284846
     }
 }
