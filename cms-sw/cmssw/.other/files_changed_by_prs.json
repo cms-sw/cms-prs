@@ -4739,5 +4739,18 @@
         "number": 52823,
         "state": "open",
         "updated_at": 1797262710
+    },
+    "52824": {
+        "base_branch": "CMSSW_10_6_X",
+        "changed_files_names": [
+            "SimG4Core/Application/interface/RunManagerMTWorker.h",
+            "SimG4Core/Application/python/g4SimHits_cfi.py",
+            "SimG4Core/Application/src/RunManagerMTWorker.cc",
+            "SimG4Core/CustomPhysics/python/Exotica_HSCP_SIM_cfi.py"
+        ],
+        "created_at": 1797262716,
+        "number": 52824,
+        "state": "open",
+        "updated_at": 1797262743
     }
 }
