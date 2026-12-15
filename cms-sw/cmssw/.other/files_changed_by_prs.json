@@ -3409,6 +3409,7 @@
             "RecoLocalFastTime/Configuration/python/RecoLocalFastTime_cff.py",
             "RecoLocalFastTime/FTLRecProducers/plugins/BTLBaseRecHitSoAToAoSProducer.cc",
             "RecoLocalFastTime/FTLRecProducers/plugins/BTLRecHitSoAToAoSProducer.cc",
+            "RecoLocalFastTime/FTLRecProducers/plugins/BuildFile.xml",
             "RecoLocalFastTime/FTLRecProducers/plugins/ETLBaseRecHitSoAToAoSProducer.cc",
             "RecoLocalFastTime/FTLRecProducers/plugins/ETLRecHitSoAToAoSProducer.cc",
             "RecoLocalFastTime/FTLRecProducers/python/btlRecHitsAoS_cfi.py",
@@ -3417,7 +3418,7 @@
         "created_at": 1796203492,
         "number": 52697,
         "state": "open",
-        "updated_at": 1796980477
+        "updated_at": 1797344969
     },
     "52700": {
         "base_branch": "master",
