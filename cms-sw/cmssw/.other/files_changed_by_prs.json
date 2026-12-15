@@ -2329,12 +2329,17 @@
             "RecoLocalTracker/SiPhase2Clusterizer/plugins/Phase2TrackerClusterizer.cc",
             "RecoLocalTracker/SiPhase2Clusterizer/plugins/Phase2TrackerClusterizerSequentialAlgorithm.h",
             "RecoLocalTracker/SiPhase2Clusterizer/python/phase2TrackerClusterMerger_cfi.py",
-            "RecoLocalTracker/SiPhase2Clusterizer/test/BuildFile.xml"
+            "RecoLocalTracker/SiPhase2Clusterizer/test/BuildFile.xml",
+            "RecoLocalTracker/SiPhase2Clusterizer/test/ClusterMergerComparison.cc",
+            "RecoLocalTracker/SiPhase2Clusterizer/test/ClusterMergerValidationTest_cfg.py",
+            "RecoLocalTracker/SiPhase2Clusterizer/test/ClustersValidation.cc",
+            "RecoLocalTracker/SiPhase2Clusterizer/test/Phase2TrackerDigiBadStripMasker.cc",
+            "RecoLocalTracker/SiPhase2Clusterizer/test/test_catch2_Phase2TrackerClusterMerger.cpp"
         ],
         "created_at": 1793204373,
         "number": 52322,
         "state": "open",
-        "updated_at": 1793784817
+        "updated_at": 1797346604
     },
     "52347": {
         "base_branch": "master",
