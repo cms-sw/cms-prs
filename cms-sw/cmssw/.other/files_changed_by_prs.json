@@ -5690,5 +5690,16 @@
         "number": 52851,
         "state": "open",
         "updated_at": 1797354204
+    },
+    "52852": {
+        "base_branch": "CMSSW_17_1_X",
+        "changed_files_names": [
+            "GeneratorInterface/Pythia8Interface/plugins/LHAupLesHouches.cc",
+            "GeneratorInterface/Pythia8Interface/plugins/Pythia8Hadronizer.cc"
+        ],
+        "created_at": 1797360135,
+        "number": 52852,
+        "state": "open",
+        "updated_at": 1797360158
     }
 }
