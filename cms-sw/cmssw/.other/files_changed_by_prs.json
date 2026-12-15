@@ -2846,12 +2846,14 @@
     "52485": {
         "base_branch": "master",
         "changed_files_names": [
-            "DataFormats/SoATemplate/interface/SoAConstMultiView.h"
+            "DataFormats/SoATemplate/interface/SoAConstMultiView.h",
+            "DataFormats/SoATemplate/test/SoAMultiView_t.cu",
+            "DataFormats/SoATemplate/test/SoAMultiView_t.hip.cc"
         ],
         "created_at": 1794386342,
         "number": 52485,
         "state": "open",
-        "updated_at": 1794598588
+        "updated_at": 1797338341
     },
     "52488": {
         "base_branch": "master",
