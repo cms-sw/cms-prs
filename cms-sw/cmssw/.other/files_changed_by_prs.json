@@ -3413,11 +3413,11 @@
         "base_branch": "master",
         "changed_files_names": [
             "CondFormats/MTDObjects/BuildFile.xml",
-            "CondFormats/MTDObjects/interface/BTLNavigationHost.h",
-            "CondFormats/MTDObjects/interface/BTLNavigationSoA.h",
-            "CondFormats/MTDObjects/interface/alpaka/BTLNavigationDevice.h",
-            "CondFormats/MTDObjects/src/T_EventSetup_BTLNavigationHost.cc",
-            "CondFormats/MTDObjects/src/alpaka/T_EventSetup_BTLNavigationDevice.cc",
+            "CondFormats/MTDObjects/interface/MTDNavigationHost.h",
+            "CondFormats/MTDObjects/interface/MTDNavigationSoA.h",
+            "CondFormats/MTDObjects/interface/alpaka/MTDNavigationDevice.h",
+            "CondFormats/MTDObjects/src/T_EventSetup_MTDNavigationHost.cc",
+            "CondFormats/MTDObjects/src/alpaka/T_EventSetup_MTDNavigationDevice.cc",
             "Configuration/ProcessModifiers/python/alpakaValidationMTD_cff.py",
             "Configuration/ProcessModifiers/python/alpakaValidation_cff.py",
             "Configuration/ProcessModifiers/python/trackExtenderWithMTDPortable_cff.py",
@@ -3436,7 +3436,7 @@
             "RecoMTD/Configuration/python/mtdGlobalReco_cff.py",
             "RecoMTD/TrackExtender/plugins/BuildFile.xml",
             "RecoMTD/TrackExtender/plugins/TrackExtenderWithMTDFromSoAProducer.cc",
-            "RecoMTD/TrackExtender/plugins/alpaka/BTLNavigationESProducer.cc",
+            "RecoMTD/TrackExtender/plugins/alpaka/MTDNavigationESProducer.cc",
             "RecoMTD/TrackExtender/plugins/alpaka/MtdTrackExtenderAlgo.dev.cc",
             "RecoMTD/TrackExtender/plugins/alpaka/MtdTrackExtenderAlgo.h",
             "RecoMTD/TrackExtender/plugins/alpaka/MtdTrackExtenderCellGrid.h",
@@ -3456,12 +3456,14 @@
             "Validation/Configuration/python/mtdSimValid_cff.py",
             "Validation/MtdValidation/plugins/BuildFile.xml",
             "Validation/MtdValidation/plugins/MtdTrackExtenderCompareSoA.cc",
+            "Validation/MtdValidation/plugins/MtdTracksValidation.cc",
+            "Validation/MtdValidation/python/hltMtdValidation_cff.py",
             "Validation/MtdValidation/python/mtdTrackExtenderCompareSoA_cff.py"
         ],
         "created_at": 1796267506,
         "number": 52705,
         "state": "open",
-        "updated_at": 1797355553
+        "updated_at": 1797356307
     },
     "52720": {
         "base_branch": "master",
