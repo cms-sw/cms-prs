@@ -5933,5 +5933,21 @@
         "number": 52873,
         "state": "open",
         "updated_at": 1797437021
+    },
+    "52874": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "RecoTracker/LSTCore/src/alpaka/EtaPhiGrid.h",
+            "RecoTracker/LSTCore/src/alpaka/Hit.h",
+            "RecoTracker/LSTCore/src/alpaka/HitBuckets.h",
+            "RecoTracker/LSTCore/src/alpaka/Kernels.h",
+            "RecoTracker/LSTCore/src/alpaka/LSTEvent.dev.cc",
+            "RecoTracker/LSTCore/src/alpaka/PixelTripletAccessors.h",
+            "RecoTracker/LSTCore/src/alpaka/TrackCandidate.h"
+        ],
+        "created_at": 1797442899,
+        "number": 52874,
+        "state": "open",
+        "updated_at": 1797442931
     }
 }
