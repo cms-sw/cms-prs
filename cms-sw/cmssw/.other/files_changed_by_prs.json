@@ -3237,6 +3237,7 @@
             "EventFilter/MTDRawToDigi/test/btlRawOccupancyAnalyzer_cfg.py",
             "EventFilter/MTDRawToDigi/test/btlRawToDigiValidator_cfg.py",
             "EventFilter/MTDRawToDigi/test/dumpBTLRawDataBuffer_cfg.py",
+            "EventFilter/MTDRawToDigi/test/testBTLDigiRawClosure.sh",
             "EventFilter/MTDRawToDigi/test/testBTLDigiToRawProducer_cfg.py",
             "EventFilter/MTDRawToDigi/test/testBTLRawToDigiProducer_cfg.py",
             "RecoLocalFastTime/Configuration/python/RecoLocalFastTime_cff.py",
@@ -3245,7 +3246,7 @@
         "created_at": 1795524721,
         "number": 52643,
         "state": "open",
-        "updated_at": 1797062438
+        "updated_at": 1797429598
     },
     "52657": {
         "base_branch": "master",
