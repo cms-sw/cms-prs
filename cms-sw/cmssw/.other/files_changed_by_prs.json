@@ -5810,5 +5810,19 @@
         "number": 52864,
         "state": "open",
         "updated_at": 1797411836
+    },
+    "52865": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "CondFormats/HcalObjects/interface/HcalPulseShapesHost.h",
+            "CondFormats/HcalObjects/interface/alpaka/HcalPulseShapesPortableDevice.h",
+            "CondFormats/HcalObjects/src/ES_HcalPulseShapesHost.cc",
+            "CondFormats/HcalObjects/src/alpaka/ES_HcalPulseShapesDevice.cc",
+            "RecoLocalCalo/HcalRecAlgos/plugins/alpaka/HcalPulseShapesFromLookupESProducer.cc"
+        ],
+        "created_at": 1797420236,
+        "number": 52865,
+        "state": "open",
+        "updated_at": 1797420264
     }
 }
