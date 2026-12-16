@@ -5868,5 +5868,40 @@
         "number": 52874,
         "state": "open",
         "updated_at": 1797442931
+    },
+    "52875": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "FWIO/RNTupleTempInput/BuildFile.xml",
+            "FWIO/RNTupleTempInput/interface/RNTupleFileBlock.h",
+            "FWIO/RNTupleTempInput/plugins/BuildFile.xml",
+            "FWIO/RNTupleTempInput/plugins/RootFile.cc",
+            "FWIO/RNTupleTempInput/plugins/RootRNTuple.h",
+            "FWIO/RNTupleTempInput/src/RNTupleFileBlock.cc",
+            "FWIO/RNTupleTempInput/test/BuildFile.xml",
+            "FWIO/RNTupleTempInput/test/fileblock_t.catch2.cc",
+            "FWIO/RNTupleTempInput/test/test_catch2_main.cc",
+            "FWIO/RNTupleTempOutput/plugins/BuildFile.xml",
+            "FWIO/RNTupleTempOutput/plugins/RNTupleTempOutputModule.cc",
+            "FWIO/RNTupleTempOutput/plugins/RNTupleTempOutputModule.h",
+            "FWIO/RNTupleTempOutput/plugins/RootOutputFile.cc",
+            "FWIO/RNTupleTempOutput/plugins/RootOutputRNTuple.cc",
+            "FWIO/RNTupleTempOutput/plugins/RootOutputRNTuple.h",
+            "FWIO/RNTupleTempOutput/test/BuildFile.xml",
+            "FWIO/RNTupleTempOutput/test/FileBlockNotificationTest.cc",
+            "FWIO/RNTupleTempOutput/test/rntupleLayout_cfg.py",
+            "FWIO/RNTupleTempOutput/test/testRNTupleLayout.sh",
+            "FWIO/RNTupleTempOutput/test/testRNTupleLayoutCheck.py",
+            "FWIO/RNTupleTempTests/test/testFileBlockNotification_cfg.py",
+            "FWIO/RNTupleTempTests/test/testLooperEventNavigation2_cfg.py",
+            "FWIO/RNTupleTempTests/test/testLooperEventNavigation3_cfg.py",
+            "FWIO/RNTupleTempTests/test/testProcessBlock1_cfg.py",
+            "FWIO/RNTupleTempTests/test/testProcessBlockMergeOfMergedFiles_cfg.py",
+            "FWIO/RNTupleTempTests/test/testProcessBlockNOMergeOfMergedFiles_cfg.py"
+        ],
+        "created_at": 1797455211,
+        "number": 52875,
+        "state": "open",
+        "updated_at": 1797455241
     }
 }
