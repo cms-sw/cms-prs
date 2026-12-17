@@ -5871,5 +5871,23 @@
         "number": 52878,
         "state": "open",
         "updated_at": 1797508373
+    },
+    "52879": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "CalibTracker/SiPixelLorentzAngle/BuildFile.xml",
+            "CalibTracker/SiPixelLorentzAngle/python/SiPixelLorentzAngle_cfi.py",
+            "CalibTracker/SiPixelLorentzAngle/src/SiPixelLorentzAngle.cc",
+            "CalibTracker/SiPixelLorentzAngle/src/SiPixelLorentzAngle.h",
+            "CalibTracker/SiPixelLorentzAngle/test/BuildFile.xml",
+            "CalibTracker/SiPixelLorentzAngle/test/SiPixelLorentzAngleCosmic_cfg.py",
+            "CalibTracker/SiPixelLorentzAngle/test/SiPixelLorentzAngle_cfg.py",
+            "CalibTracker/SiPixelLorentzAngle/test/checkSiPixelLorentzAngleTrees.py",
+            "CalibTracker/SiPixelLorentzAngle/test/testSiPixelLorentzAngleTrees.sh"
+        ],
+        "created_at": 1797513988,
+        "number": 52879,
+        "state": "open",
+        "updated_at": 1797514019
     }
 }
