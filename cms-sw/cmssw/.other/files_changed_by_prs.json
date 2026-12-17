@@ -5888,5 +5888,19 @@
         "number": 52879,
         "state": "open",
         "updated_at": 1797514019
+    },
+    "52880": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "PhysicsTools/HepMCCandAlgos/plugins/GenVisTauProducer.cc",
+            "PhysicsTools/NanoAOD/plugins/CandMCMatchTableProducer.cc",
+            "PhysicsTools/NanoAOD/python/nanoDQM_cfi.py",
+            "PhysicsTools/NanoAOD/python/taus_cff.py",
+            "RecoTauTag/RecoTau/python/tauIdWPsDefs.py"
+        ],
+        "created_at": 1797516859,
+        "number": 52880,
+        "state": "open",
+        "updated_at": 1797516893
     }
 }
