@@ -5862,5 +5862,38 @@
         "number": 52875,
         "state": "open",
         "updated_at": 1797455241
+    },
+    "52876": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "Calibration/HcalAlCaRecoProducers/plugins/BuildFile.xml",
+            "Calibration/HcalAlCaRecoProducers/plugins/HcalUMNioEventTypeFilter.cc",
+            "Calibration/HcalAlCaRecoProducers/python/ALCARECOHcalCalPedestalRaw_Output_cff.py",
+            "Calibration/HcalAlCaRecoProducers/python/ALCARECOHcalCalPedestalRaw_cff.py",
+            "Calibration/HcalCalibAlgos/plugins/BuildFile.xml",
+            "Calibration/HcalCalibAlgos/plugins/HcalPedestalCalibDQMAnalyzer.cc",
+            "Calibration/HcalCalibAlgos/plugins/HcalPedestalCalibDQMAnalyzer.h",
+            "Calibration/HcalCalibAlgos/plugins/HcalPedestalCalibHarvester.cc",
+            "Calibration/HcalCalibAlgos/plugins/HcalPedestalCalibHarvester.h",
+            "Calibration/HcalCalibAlgos/python/ALCARECOPromptCalibProdHcalPedestals_Output_cff.py",
+            "Calibration/HcalCalibAlgos/python/ALCARECOPromptCalibProdHcalPedestals_cff.py",
+            "Calibration/HcalCalibAlgos/python/AlcaHcalPedestalsHarvester_cff.py",
+            "CondFormats/Common/data/HcalPedestalWidthsRcd_prep.json",
+            "CondFormats/Common/data/HcalPedestalWidthsRcd_prod.json",
+            "CondFormats/Common/data/HcalPedestalsRcd_prep.json",
+            "CondFormats/Common/data/HcalPedestalsRcd_prod.json",
+            "CondFormats/Common/test/DropBoxMetadataReader.py",
+            "CondFormats/Common/test/ProduceDropBoxMetadata.py",
+            "Configuration/AlCa/python/autoPCL.py",
+            "Configuration/EventContent/python/AlCaRecoOutput_cff.py",
+            "Configuration/PyReleaseValidation/python/relval_production.py",
+            "Configuration/PyReleaseValidation/python/relval_steps.py",
+            "Configuration/StandardSequences/python/AlCaHarvesting_cff.py",
+            "Configuration/StandardSequences/python/AlCaRecoStreams_cff.py"
+        ],
+        "created_at": 1797491703,
+        "number": 52876,
+        "state": "open",
+        "updated_at": 1797491733
     }
 }
