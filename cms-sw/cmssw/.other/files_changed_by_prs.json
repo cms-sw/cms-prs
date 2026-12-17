@@ -5725,6 +5725,7 @@
         "base_branch": "CMSSW_17_1_X",
         "changed_files_names": [
             "PhysicsTools/HepMCCandAlgos/plugins/GenVisTauProducer.cc",
+            "PhysicsTools/NanoAOD/plugins/CandMCMatchTableProducer.cc",
             "PhysicsTools/NanoAOD/python/nanoDQM_cfi.py",
             "PhysicsTools/NanoAOD/python/taus_cff.py",
             "RecoTauTag/RecoTau/python/tauIdWPsDefs.py"
@@ -5732,7 +5733,7 @@
         "created_at": 1797436893,
         "number": 52872,
         "state": "open",
-        "updated_at": 1797436926
+        "updated_at": 1797512404
     },
     "52873": {
         "base_branch": "master",
