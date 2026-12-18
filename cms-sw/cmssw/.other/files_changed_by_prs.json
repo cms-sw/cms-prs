@@ -5919,5 +5919,31 @@
         "number": 52885,
         "state": "open",
         "updated_at": 1797538243
+    },
+    "52886": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "CondFormats/SiPixelTransient/interface/SiPixelUtils.h",
+            "CondFormats/SiPixelTransient/src/SiPixelGenError.cc",
+            "CondFormats/SiPixelTransient/src/SiPixelTemplate.cc",
+            "CondFormats/SiPixelTransient/src/SiPixelUtils.cc",
+            "RecoLocalTracker/SiPixelRecHits/BuildFile.xml",
+            "RecoLocalTracker/SiPixelRecHits/interface/PixelGenErrorTablesHost.h",
+            "RecoLocalTracker/SiPixelRecHits/interface/PixelGenErrorTablesSoA.h",
+            "RecoLocalTracker/SiPixelRecHits/interface/alpaka/PixelGenErrorTablesDevice.h",
+            "RecoLocalTracker/SiPixelRecHits/interface/pixelCPEforDeviceTrackAngles.h",
+            "RecoLocalTracker/SiPixelRecHits/plugins/alpaka/PixelGenErrorTablesESProducerAlpaka.cc",
+            "RecoLocalTracker/SiPixelRecHits/src/ES_PixelGenErrorTables.cc",
+            "RecoLocalTracker/SiPixelRecHits/src/alpaka/ES_PixelGenErrorTables.cc",
+            "RecoLocalTracker/SiPixelRecHits/test/BuildFile.xml",
+            "RecoLocalTracker/SiPixelRecHits/test/alpaka/PixelCPETrackAnglesTestKernel.dev.cc",
+            "RecoLocalTracker/SiPixelRecHits/test/alpaka/PixelCPETrackAnglesTestKernel.h",
+            "RecoLocalTracker/SiPixelRecHits/test/alpaka/TestPixelCPETrackAngles.cc",
+            "RecoLocalTracker/SiPixelRecHits/test/testPixelCPETrackAngles_cfg.py"
+        ],
+        "created_at": 1797560461,
+        "number": 52886,
+        "state": "open",
+        "updated_at": 1797560491
     }
 }
