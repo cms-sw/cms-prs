@@ -5618,5 +5618,27 @@
         "number": 52886,
         "state": "open",
         "updated_at": 1797560491
+    },
+    "52887": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltL1SeedsForDSTPFScoutingDoubleEG_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltL1SeedsForDSTPFScoutingDoubleMuon_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltL1SeedsForDSTPFScoutingJetHT_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltL1SeedsForDSTPFScoutingSingleMuon_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_PFScouting_DoubleEG_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_PFScouting_DoubleMuon_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_PFScouting_JetHT_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_PFScouting_SingleMuon_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTPFScoutingSequence_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/DST_PFScouting_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33_cff.py",
+            "HLTrigger/Configuration/python/customizeHLTforCMSSW.py",
+            "HLTriggerOffline/Btag/python/HltBtagValidation_cff.py"
+        ],
+        "created_at": 1797582764,
+        "number": 52887,
+        "state": "open",
+        "updated_at": 1797582814
     }
 }
