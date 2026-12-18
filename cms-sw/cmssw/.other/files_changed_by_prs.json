@@ -5640,5 +5640,18 @@
         "number": 52887,
         "state": "open",
         "updated_at": 1797582814
+    },
+    "52888": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "DataFormats/Portable/test/BuildFile.xml",
+            "DataFormats/Portable/test/alpaka/testSoAConstMultiViewOutOfRange.dev.cc",
+            "DataFormats/Portable/test/alpaka/test_catch2_SoAConstMultiViewRangeChecks.dev.cc",
+            "DataFormats/Portable/test/testSoAConstMultiViewOutOfRange.sh"
+        ],
+        "created_at": 1797598276,
+        "number": 52888,
+        "state": "open",
+        "updated_at": 1797598300
     }
 }
