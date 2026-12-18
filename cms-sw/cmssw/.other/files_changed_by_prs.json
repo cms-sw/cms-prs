@@ -5827,5 +5827,18 @@
         "number": 52897,
         "state": "open",
         "updated_at": 1797600960
+    },
+    "52898": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "FWCore/Services/scripts/edmDumpDependencyGraphToVisJS.py",
+            "FWCore/Services/test/test_dumpDependencyGraphVisJS_check.py",
+            "FWCore/Services/web/README.md",
+            "FWCore/Services/web/dependencyGraph.html"
+        ],
+        "created_at": 1797623335,
+        "number": 52898,
+        "state": "open",
+        "updated_at": 1797623365
     }
 }
