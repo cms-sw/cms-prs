@@ -5744,5 +5744,40 @@
         "number": 52905,
         "state": "open",
         "updated_at": 1797840426
+    },
+    "52906": {
+        "base_branch": "CMSSW_15_1_X",
+        "changed_files_names": [
+            "Configuration/EventContent/python/EventContent_cff.py",
+            "Configuration/PyReleaseValidation/python/relval_standard.py",
+            "Configuration/PyReleaseValidation/python/relval_steps.py",
+            "PhysicsTools/NanoAOD/python/triggerObjects_cff.py",
+            "PhysicsTools/PatAlgos/python/slimming/miniAOD_tools.py",
+            "TauAnalysis/MCEmbeddingTools/docs/README.md",
+            "TauAnalysis/MCEmbeddingTools/docs/cmsDriver_cmds_DATA_RUN3.sh",
+            "TauAnalysis/MCEmbeddingTools/plugins/BuildFile.xml",
+            "TauAnalysis/MCEmbeddingTools/plugins/EmbeddingLHEProducer.cc",
+            "TauAnalysis/MCEmbeddingTools/plugins/MuMuForEmbeddingSelector.cc",
+            "TauAnalysis/MCEmbeddingTools/python/Cleaning_RECO_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/Embedding_EventContent_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/LHE_USER_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/Merging_USER_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/Nano_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/Selection_FILTER_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/Simulation_GEN_cfi.py",
+            "TauAnalysis/MCEmbeddingTools/python/Simulation_HLT_customiser_cff.py",
+            "TauAnalysis/MCEmbeddingTools/python/Simulation_RECO_cff.py",
+            "TauAnalysis/MCEmbeddingTools/test/BuildFile.xml",
+            "TauAnalysis/MCEmbeddingTools/test/run_2016postVFPUL_workflow_tests.sh",
+            "TauAnalysis/MCEmbeddingTools/test/run_2016preVFPUL_workflow_tests.sh",
+            "TauAnalysis/MCEmbeddingTools/test/run_2017UL_workflow_tests.sh",
+            "TauAnalysis/MCEmbeddingTools/test/run_2018UL_workflow_tests.sh",
+            "TauAnalysis/MCEmbeddingTools/test/run_2022_workflow_tests.sh",
+            "TauAnalysis/MCEmbeddingTools/test/run_2024_workflow_tests.sh"
+        ],
+        "created_at": 1797840517,
+        "number": 52906,
+        "state": "open",
+        "updated_at": 1797840551
     }
 }
