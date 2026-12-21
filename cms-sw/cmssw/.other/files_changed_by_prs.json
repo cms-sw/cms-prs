@@ -6098,5 +6098,22 @@
         "number": 52919,
         "state": "open",
         "updated_at": 1797868781
+    },
+    "52920": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "FWCore/Reflection/bin/BuildFile.xml",
+            "FWCore/Reflection/bin/EdmCheckDictionaries.cc",
+            "FWCore/Reflection/test/BuildFile.xml",
+            "FWCore/Reflection/test/run_edmCheckDictionaries.sh",
+            "FWCore/Reflection/test/stubs/TestObjectsWithoutDictionary.cc",
+            "FWCore/Reflection/test/stubs/TestObjectsWithoutDictionary.h",
+            "FWCore/Reflection/test/stubs/classes_WithoutDictionary.h",
+            "FWCore/Reflection/test/stubs/classes_WithoutDictionary_def.xml"
+        ],
+        "created_at": 1797875704,
+        "number": 52920,
+        "state": "open",
+        "updated_at": 1797875737
     }
 }
