@@ -5905,6 +5905,7 @@
             "FWCore/Framework/src/EDLooperBase.cc",
             "FWCore/Framework/src/ModuleTransitionWorker.cc",
             "FWCore/Framework/src/OutputModuleCommunicatorT.cc",
+            "FWCore/Framework/src/OutputModuleCore.cc",
             "FWCore/Framework/src/PrincipalGetAdapter.cc",
             "FWCore/Framework/src/ProductResolvers.cc",
             "FWCore/Framework/src/TransitionWorkerBase.cc",
@@ -5951,7 +5952,7 @@
         "created_at": 1797862038,
         "number": 52916,
         "state": "open",
-        "updated_at": 1797883554
+        "updated_at": 1797951647
     },
     "52917": {
         "base_branch": "master",
