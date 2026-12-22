@@ -3755,6 +3755,7 @@
             "DataFormats/HLTScouting/interface/ScoutingMuon.h",
             "DataFormats/HLTScouting/interface/ScoutingPFJet.h",
             "DataFormats/HLTScouting/interface/ScoutingPackedTrack.h",
+            "DataFormats/HLTScouting/interface/ScoutingPacking.h",
             "DataFormats/HLTScouting/interface/ScoutingPhoton.h",
             "DataFormats/HLTScouting/interface/ScoutingSecondaryVertex.h",
             "DataFormats/HLTScouting/interface/ScoutingTrackCovCholD.h",
@@ -3779,20 +3780,12 @@
             "HLTrigger/HLTScouting/test/hltScoutingNanoCheck.py",
             "HLTrigger/HLTScouting/test/hltScoutingToNano_cfg.py",
             "HLTrigger/HLTScouting/test/test_catch2_covariance.cc",
-            "HLTrigger/NGTScouting/interface/pfCandidateTrackIndex.h",
-            "HLTrigger/NGTScouting/plugins/HLTPFCandidateExtraTableProducer.cc",
-            "HLTrigger/NGTScouting/plugins/HLTVertexTableProducer.cc",
-            "HLTrigger/NGTScouting/python/HLTNanoProducer_cff.py",
-            "HLTrigger/NGTScouting/python/hltElectrons_cfi.py",
-            "HLTrigger/NGTScouting/python/hltJets_cfi.py",
-            "HLTrigger/NGTScouting/python/hltNanoDQM_cff.py",
-            "HLTrigger/NGTScouting/python/hltPhotons_cfi.py",
-            "HLTrigger/NGTScouting/python/hltTriggerObjects_cff.py"
+            "HLTrigger/HLTScouting/test/test_catch2_packing.cc"
         ],
         "created_at": 1796917387,
         "number": 52796,
         "state": "open",
-        "updated_at": 1797041897
+        "updated_at": 1797955689
     },
     "52797": {
         "base_branch": "master",
