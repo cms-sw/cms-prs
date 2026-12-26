@@ -5880,5 +5880,33 @@
         "number": 52933,
         "state": "open",
         "updated_at": 1798316117
+    },
+    "52934": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_DiJet_MET.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_DoubleEle_Hadronic.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_DoubleMuon_Hadronic.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_Electron_BJet.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_InclusiveHT.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_MuEle_Hadronic.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_Muon_BJet.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_Muon_Hadronic.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_Razor.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_SingleLepton.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_VBF_Mu.cc",
+            "HLTriggerOffline/SUSYBSM/src/SUSY_HLT_alphaT.cc",
+            "L1Trigger/L1TMuonBarrel/src/L1TMuonBarrelKalmanAlgo.cc",
+            "L1Trigger/L1TMuonBarrel/src/L1TMuonBarrelKalmanSectorProcessor.cc",
+            "L1Trigger/Phase2L1GMT/src/KMTFCore.cc",
+            "L1Trigger/Phase2L1GMT/src/L1TPhase2GMTBarrelStubProcessor.cc",
+            "L1Trigger/Phase2L1GMT/src/L1TPhase2GMTEndcapStubProcessor.cc",
+            "L1Trigger/Phase2L1ParticleFlow/src/egamma/l2tkeleregression_ref.cpp",
+            "L1Trigger/Phase2L1ParticleFlow/src/egamma/pftkegalgo_ref.cpp"
+        ],
+        "created_at": 1798321812,
+        "number": 52934,
+        "state": "open",
+        "updated_at": 1798321881
     }
 }
