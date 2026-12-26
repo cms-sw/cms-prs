@@ -5856,5 +5856,29 @@
         "number": 52930,
         "state": "open",
         "updated_at": 1798016381
+    },
+    "52933": {
+        "base_branch": "master",
+        "changed_files_names": [
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHpsDoublePFTau35PreDeepTau_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHpsPFTau150PreDeepTau_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHpsPFTau27PreDeepTau_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltHpsPFTau30PreDeepTau_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/modules/hltUnsortedOfflinePrimaryVertices_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/HLT_DoubleMediumChargedIsoPFTauHPS40_eta2p1_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/HLT_DoubleMediumDeepTauPFTauHPS35_eta2p1_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/HLT_Ele30_WPTight_L1Seeded_LooseDeepTauPFTauHPS30_eta2p1_CrossL1_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/HLT_IsoMu20_eta2p1_LooseDeepTauPFTauHPS27_eta2p1_CrossL1_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/paths/HLT_LooseDeepTauPFTauHPS150_L1NN_eta2p1_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTCaloMETReconstruction_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33/sequences/HLTParticleFlowSequence_cfi.py",
+            "HLTrigger/Configuration/python/HLT_75e33_timing_cff.py",
+            "RecoMuon/TrackerSeedGenerator/plugins/MuonHLTSeedMVAClassifierPhase2.cc",
+            "RecoTICL/Linking/plugins/TracksterLinkingbySkeletons.cc"
+        ],
+        "created_at": 1798316086,
+        "number": 52933,
+        "state": "open",
+        "updated_at": 1798316117
     }
 }
