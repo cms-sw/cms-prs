@@ -5981,6 +5981,7 @@
         "base_branch": "master",
         "changed_files_names": [
             "Configuration/PyReleaseValidation/python/relval_steps.py",
+            "DQM/HGCAL/plugins/HGCalDigiDQM.cc",
             "DataFormats/HGCalDigi/interface/HGCalDigiHost.h",
             "DataFormats/HGCalDigi/interface/HGCalDigiSoA.h",
             "DataFormats/HGCalDigi/interface/HGCalECONDPacketInfoSoA.h",
@@ -5989,11 +5990,14 @@
             "DataFormats/HGCalDigi/src/alpaka/classes_rocm_def.xml",
             "DataFormats/HGCalDigi/src/classes.cc",
             "DataFormats/HGCalDigi/src/classes_def.xml",
+            "EventFilter/HGCalRawToDigi/plugins/HGCalRawToDigi.cc",
+            "EventFilter/HGCalRawToDigi/src/HGCalUnpacker.cc",
             "RecoLocalCalo/Configuration/python/hgcalTestBeamLocalReco_cff.py",
             "RecoLocalCalo/HGCalRecAlgos/interface/alpaka/HGCalPedestalAccumulatorAlgorithms.h",
             "RecoLocalCalo/HGCalRecAlgos/interface/alpaka/HGCalPedestalAccumulatorKernels.h",
             "RecoLocalCalo/HGCalRecAlgos/plugins/alpaka/HGCalPedestalAccumulatorAlgorithms.dev.cc",
             "RecoLocalCalo/HGCalRecAlgos/plugins/alpaka/HGCalPedestalAnalyzer.cc",
+            "RecoLocalCalo/HGCalRecAlgos/plugins/alpaka/HGCalRecHitCalibrationAlgorithms.dev.cc",
             "RecoLocalCalo/HGCalRecAlgos/plugins/alpaka/HGCalRecHitProducers.cc",
             "RecoLocalCalo/HGCalRecAlgos/test/BuildFile.xml",
             "RecoLocalCalo/HGCalRecAlgos/test/alpaka/testPedestalAccumulators.dev.cc"
@@ -6001,6 +6005,6 @@
         "created_at": 1798578768,
         "number": 52942,
         "state": "open",
-        "updated_at": 1798578928
+        "updated_at": 1798581968
     }
 }
