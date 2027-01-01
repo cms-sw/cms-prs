@@ -6086,5 +6086,20 @@
         "number": 52950,
         "state": "open",
         "updated_at": 1798761931
+    },
+    "52952": {
+        "base_branch": "CMSSW_14_0_X",
+        "changed_files_names": [
+            "SimG4Core/CustomPhysics/src/CMSQuirkPhysics.cc",
+            "SimG4Core/CustomPhysics/src/CustomPhysicsList.cc",
+            "SimG4Core/CustomPhysics/src/CustomPhysicsListSS.cc",
+            "SimG4Core/CustomPhysics/test/BuildFile.xml",
+            "SimG4Core/CustomPhysics/test/testHeavyParticleIonisation.cpp",
+            "SimG4Core/PhysicsLists/src/CMSMonopolePhysics.cc"
+        ],
+        "created_at": 1798814836,
+        "number": 52952,
+        "state": "open",
+        "updated_at": 1798814866
     }
 }
