@@ -6068,12 +6068,13 @@
     "52949": {
         "base_branch": "CMSSW_17_1_X",
         "changed_files_names": [
+            "SimG4Core/Application/src/RunManagerMTWorker.cc",
             "SimG4Core/CustomPhysics/python/Exotica_HSCP_SIM_cfi.py"
         ],
         "created_at": 1798739857,
         "number": 52949,
         "state": "open",
-        "updated_at": 1798739880
+        "updated_at": 1798761939
     },
     "52950": {
         "base_branch": "CMSSW_20_0_X",
