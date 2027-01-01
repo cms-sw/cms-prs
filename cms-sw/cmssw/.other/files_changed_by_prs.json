@@ -6013,13 +6013,19 @@
     "52944": {
         "base_branch": "master",
         "changed_files_names": [
-            "SimG4Core/Application/src/RunManagerMTWorker.cc",
-            "SimG4Core/CustomPhysics/python/Exotica_HSCP_SIM_cfi.py"
+            "SimG4Core/Application/interface/Phase2SteppingAction.h",
+            "SimG4Core/Application/interface/SteppingAction.h",
+            "SimG4Core/Application/python/NeutronBGforMuons_cff.py",
+            "SimG4Core/Application/python/g4SimHits_cfi.py",
+            "SimG4Core/Application/src/Phase2SteppingAction.cc",
+            "SimG4Core/Application/src/SteppingAction.cc",
+            "SimG4Core/CustomPhysics/doc/Quirks.md",
+            "SimG4Core/CustomPhysics/python/Exotica_Quirk_SIM_cfi.py"
         ],
         "created_at": 1798739725,
         "number": 52944,
         "state": "open",
-        "updated_at": 1798761889
+        "updated_at": 1798818121
     },
     "52945": {
         "base_branch": "CMSSW_14_0_X",
